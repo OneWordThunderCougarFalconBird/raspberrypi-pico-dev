@@ -2,6 +2,13 @@
 
 Where I play around with some Pico stuff.
 
+## Sub Folders
+
+- `i2c-dma`: use DMA with i2c
+- `serial-dma`: use DMA with the serial port
+- `serial-pio`: use PIO to create extra serial ports
+- `spi-dma`: use DMA with spi
+
 # MIT License
 
 **Copyright (c) 2026 Kevin J. Walchko**
