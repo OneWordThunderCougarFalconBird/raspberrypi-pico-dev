@@ -39,5 +39,6 @@ message(STATUS " ${OSN}: ${OS_VERSION}")
 message(STATUS " ${PROC}")
 message(STATUS "-------------------------------------")
 
+add_subdirectory(i2c-dma)
 add_subdirectory(serial-dma)
 add_subdirectory(serial-pio)
